@@ -1,6 +1,6 @@
 {
-  "version": "5.0.4",
-  "notes": "Sua loi hook execFile/spawn gay ket Select Server khi mo Hidemium",
+  "version": "5.0.5",
+  "notes": "Dong goi day du hook_prod.js + cdp_late.js + healer-license.js + rewrite.json",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-antidetect/main/app-update.zip",
-  "updatedAt": "2026-12-17T10:23:50.583Z"
+  "updatedAt": "2026-12-18T07:40:36.466Z"
 }
